@@ -3,7 +3,7 @@ from fastapi import FastAPI
 
 # 1. Cria a instância principal da nossa aplicação
 app = FastAPI(
-    title="API do Meu Projeto",
+    title="API do Meu Projeto - Programação para web III",
     version="0.1.0"
 )
 
